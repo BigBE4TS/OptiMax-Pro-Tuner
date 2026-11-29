@@ -80,6 +80,9 @@ runs per side, and compare 1% lows rather than averages.
 - **Diagnostics.** Live CPU, GPU, memory, video memory and DPC latency, a stall watchdog, and
   frame-time capture. When something hitches, OptiMax says what held your machine up, including
   when the cause was another program or OptiMax itself, and when it cannot help.
+- **System Check.** Compares your graphics and chipset drivers with the latest versions from a
+  signed list, and flags drivers with a known problem. It never downloads or installs anything: it
+  opens the vendor's page.
 - **Core Tweaks.** Windows timer resolution, core parking off, CPU and GPU priorities, and GPU
   interrupt placement, applied while your game runs and taken back off when it closes.
 - **Game library.** Per-game settings, optional P-core pinning, and per-game NVIDIA low-latency
@@ -120,13 +123,15 @@ OptiMax changes system settings, asks for administrator rights, and is not code-
 (Authenticode). Machine-learning scanners sometimes flag that combination, and Windows SmartScreen
 may warn the first time you run a downloaded copy.
 
-**v4.6.0 status:**
+**v4.6.1 status:**
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/5e02adb9f5d76e587137995bbe2d153bf05214c686ee8047f9008bf317396a7a) | 1/72. The only one is Symantec `ML.Attribute.HighConfidence`, a generic machine-learning heuristic, not a malware family |
+| [VirusTotal](https://www.virustotal.com/gui/file/f7087820aa682c965996dd734be21f5065622f37232a8f420ae9d7b81b58e1cd) | One detection, the same as v4.6.0: Symantec's generic machine-learning heuristic, not a malware family |
 | Microsoft Defender | Not detected |
-| Microsoft security-intelligence review | "No positive detection, no telemetry indicators". Submission `aa8f418b-4513-4480-9f0e-560f688cb9fd`, closed |
+
+v4.6.0 was also reviewed by Microsoft's security-intelligence team: "No positive detection, no telemetry
+indicators" (submission `aa8f418b-4513-4480-9f0e-560f688cb9fd`, closed).
 
 **Check your download:**
 
@@ -135,7 +140,7 @@ Get-FileHash .\OptiMax_Profiler.exe -Algorithm SHA256
 ```
 
 It should match the first line of [`OptiMax_Profiler.exe.sha256`](OptiMax_Profiler.exe.sha256). For
-v4.6.0 that is `5e02adb9f5d76e587137995bbe2d153bf05214c686ee8047f9008bf317396a7a`.
+v4.6.1 that is `f7087820aa682c965996dd734be21f5065622f37232a8f420ae9d7b81b58e1cd`.
 
 ---
 
