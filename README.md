@@ -1,7 +1,7 @@
 # OptiMax Pro-Tuner
 
 [![Latest release](https://img.shields.io/github/v/release/BigBE4TS/OptiMax-Pro-Tuner?style=for-the-badge&label=release)](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest)
-[![VirusTotal 1/72](https://img.shields.io/badge/VirusTotal-1%2F72-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/5e02adb9f5d76e587137995bbe2d153bf05214c686ee8047f9008bf317396a7a)
+[![VirusTotal: 1 detection](https://img.shields.io/badge/VirusTotal-1%20detection-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/830226a09084ba034e5a106aeb123791ddac2c02961136316fb70309df9b949a)
 [![Microsoft: no detection](https://img.shields.io/badge/Microsoft-no%20detection-brightgreen?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/wdsi/submissions)
 [![Website](https://img.shields.io/badge/website-optimax--pro--tuner.pages.dev-7457e0?style=for-the-badge)](https://optimax-pro-tuner.pages.dev)
 
@@ -77,6 +77,9 @@ runs per side, and compare 1% lows rather than averages.
 
 ## What it does
 
+- **Simple and Advanced modes.** OptiMax opens in Simple mode: the Dashboard with three main
+  toggles, Games and Settings. **Settings > Advanced mode** shows every page and tweak. A tweak that
+  is on but hidden in Simple mode is never forgotten: the Dashboard counts it and links to it.
 - **Diagnostics.** Live CPU, GPU, memory, video memory and DPC latency, a stall watchdog, and
   frame-time capture. When something hitches, OptiMax says what held your machine up, including
   when the cause was another program or OptiMax itself, and when it cannot help.
@@ -123,11 +126,11 @@ OptiMax changes system settings, asks for administrator rights, and is not code-
 (Authenticode). Machine-learning scanners sometimes flag that combination, and Windows SmartScreen
 may warn the first time you run a downloaded copy.
 
-**v4.6.1 status:**
+**v4.7.0 status:**
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/f7087820aa682c965996dd734be21f5065622f37232a8f420ae9d7b81b58e1cd) | One detection, the same as v4.6.0: Symantec's generic machine-learning heuristic, not a malware family |
+| [VirusTotal](https://www.virustotal.com/gui/file/830226a09084ba034e5a106aeb123791ddac2c02961136316fb70309df9b949a) | One detection, the same as v4.6.x: Symantec's generic machine-learning heuristic (`ML.Attribute.HighConfidence`), not a malware family |
 | Microsoft Defender | Not detected |
 
 v4.6.0 was also reviewed by Microsoft's security-intelligence team: "No positive detection, no telemetry
@@ -140,7 +143,7 @@ Get-FileHash .\OptiMax_Profiler.exe -Algorithm SHA256
 ```
 
 It should match the first line of [`OptiMax_Profiler.exe.sha256`](OptiMax_Profiler.exe.sha256). For
-v4.6.1 that is `f7087820aa682c965996dd734be21f5065622f37232a8f420ae9d7b81b58e1cd`.
+v4.7.0 that is `830226a09084ba034e5a106aeb123791ddac2c02961136316fb70309df9b949a`.
 
 ---
 
