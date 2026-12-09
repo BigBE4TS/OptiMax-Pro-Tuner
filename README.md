@@ -1,8 +1,8 @@
 # OptiMax Pro-Tuner
 
 [![Latest release](https://img.shields.io/github/v/release/BigBE4TS/OptiMax-Pro-Tuner?style=for-the-badge&label=release)](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest)
-[![VirusTotal: 1 detection](https://img.shields.io/badge/VirusTotal-1%20detection-brightgreen?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/830226a09084ba034e5a106aeb123791ddac2c02961136316fb70309df9b949a)
-[![Microsoft: no detection](https://img.shields.io/badge/Microsoft-no%20detection-brightgreen?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/wdsi/submissions)
+[![VirusTotal report](https://img.shields.io/badge/VirusTotal-report-blue?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b)
+[![Microsoft: under review](https://img.shields.io/badge/Microsoft-under%20review-lightgrey?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/wdsi/submissions)
 [![Website](https://img.shields.io/badge/website-optimax--pro--tuner.pages.dev-7457e0?style=for-the-badge)](https://optimax-pro-tuner.pages.dev)
 
 **Steadier frame times. Measured, not promised.**
@@ -99,8 +99,11 @@ runs per side, and compare 1% lows rather than averages.
   that back. **Turn Off All Tweaks** undoes what it applied; **Restore Windows Defaults** goes
   further. Some changes (VBS, MSI mode, interrupt placement, boot timer) need a restart, and the app
   tells you when.
-- **Six skins.** Unslop (the default), Classic, Ultraviolet, Solar Flare, Neon Pulse and Acid Lime.
+- **Four skins.** Ember (the default), Classic, Solar Flare and Neon Pulse, each with a light version.
   [See them](https://optimax-pro-tuner.pages.dev).
+- **Clean uninstall.** OptiMax is listed in **Windows Settings > Apps**, and also has
+  **Settings > Uninstall OptiMax...**. It turns its tweaks off first, removes Start with Windows and
+  its Program Files copy, and you choose whether your settings, logs and the program file go too.
 
 ## Install and run
 
@@ -126,12 +129,12 @@ OptiMax changes system settings, asks for administrator rights, and is not code-
 (Authenticode). Machine-learning scanners sometimes flag that combination, and Windows SmartScreen
 may warn the first time you run a downloaded copy.
 
-**v4.7.0 status:**
+**v4.8.0 status:**
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/830226a09084ba034e5a106aeb123791ddac2c02961136316fb70309df9b949a) | One detection, the same as v4.6.x: Symantec's generic machine-learning heuristic (`ML.Attribute.HighConfidence`), not a malware family |
-| Microsoft Defender | Not detected |
+| [VirusTotal](https://www.virustotal.com/gui/file/22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b) | On first scan, Symantec's and Microsoft's generic machine-learning heuristics flagged it (`ML.Attribute.HighConfidence`, `Wacatac.B!ml`), not a malware family. Both were submitted for review; Symantec reviewed it and removed its detection |
+| Microsoft Defender | Not detected by a local scan with current definitions (1.465.16.0); Microsoft's review of the cloud verdict is pending |
 
 v4.6.0 was also reviewed by Microsoft's security-intelligence team: "No positive detection, no telemetry
 indicators" (submission `aa8f418b-4513-4480-9f0e-560f688cb9fd`, closed).
@@ -143,7 +146,7 @@ Get-FileHash .\OptiMax_Profiler.exe -Algorithm SHA256
 ```
 
 It should match the first line of [`OptiMax_Profiler.exe.sha256`](OptiMax_Profiler.exe.sha256). For
-v4.7.0 that is `830226a09084ba034e5a106aeb123791ddac2c02961136316fb70309df9b949a`.
+v4.8.0 that is `22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b`.
 
 ---
 
