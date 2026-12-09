@@ -2,7 +2,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/BigBE4TS/OptiMax-Pro-Tuner?style=for-the-badge&label=release)](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest)
 [![VirusTotal report](https://img.shields.io/badge/VirusTotal-report-blue?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b)
-[![Microsoft: under review](https://img.shields.io/badge/Microsoft-under%20review-lightgrey?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/wdsi/submissions)
+[![Microsoft: no detection](https://img.shields.io/badge/Microsoft-no%20detection-brightgreen?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/wdsi/submissions)
 [![Website](https://img.shields.io/badge/website-optimax--pro--tuner.pages.dev-7457e0?style=for-the-badge)](https://optimax-pro-tuner.pages.dev)
 
 **Steadier frame times. Measured, not promised.**
@@ -133,8 +133,8 @@ may warn the first time you run a downloaded copy.
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b) | On first scan, Symantec's and Microsoft's generic machine-learning heuristics flagged it (`ML.Attribute.HighConfidence`, `Wacatac.B!ml`), not a malware family. Both were submitted for review; Symantec reviewed it and removed its detection |
-| Microsoft Defender | Not detected by a local scan with current definitions (1.465.16.0); Microsoft's review of the cloud verdict is pending |
+| [VirusTotal](https://www.virustotal.com/gui/file/22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b) | On first scan, Symantec's and Microsoft's generic machine-learning heuristics flagged it (`ML.Attribute.HighConfidence`, `Wacatac.B!ml`), not a malware family. Both were submitted for review, and both removed their detection: neither found it meets their criteria for malware or a potentially unwanted application |
+| Microsoft Defender | Not detected. Microsoft reviewed v4.8.0 and removed the detection |
 
 v4.6.0 was also reviewed by Microsoft's security-intelligence team: "No positive detection, no telemetry
 indicators" (submission `aa8f418b-4513-4480-9f0e-560f688cb9fd`, closed).
