@@ -1,30 +1,22 @@
-# Kryotune
-
-[![Kryotune: find what's slowing your games down](https://kryotune.pages.dev/kryotune-card.png)](https://kryotune.pages.dev)
+# OptiMax Pro-Tuner
 
 [![Latest release](https://img.shields.io/github/v/release/BigBE4TS/OptiMax-Pro-Tuner?style=for-the-badge&label=release)](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest)
 [![VirusTotal report](https://img.shields.io/badge/VirusTotal-report-blue?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/22692e3e94c6050b464a597ecf9904824c93f4683f76ff7a2c30b804c20c007b)
 [![Microsoft: no detection](https://img.shields.io/badge/Microsoft-no%20detection-brightgreen?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/wdsi/submissions)
-[![Website](https://img.shields.io/badge/website-kryotune.pages.dev-2F8FE0?style=for-the-badge)](https://kryotune.pages.dev)
+[![Website](https://img.shields.io/badge/website-optimax--pro--tuner.pages.dev-7457e0?style=for-the-badge)](https://optimax-pro-tuner.pages.dev)
 
 **Steadier frame times. Measured, not promised.**
 
-Kryotune watches frame times, DPC latency and what your PC is doing while you play, tells you what
+OptiMax watches frame times, DPC latency and what your PC is doing while you play, tells you what
 is actually limiting you, then tunes the Windows timer, priorities and interrupts. Every change has
 an undo. It is a native C++17 and DirectX 11 app: one ~2 MB exe, no installer, no Electron, no
 browser engine.
 
 **[Download the latest release](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest/download/OptiMax_Profiler.exe)** ·
 [Release notes](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest) ·
-[Website](https://kryotune.pages.dev)
+[Website](https://optimax-pro-tuner.pages.dev)
 
 Free · Windows 10 & 11 (including LTSC) · NVIDIA & AMD · x64
-
-> **Kryotune is the new name for OptiMax Pro-Tuner.** It is the same app from the same developer. The
-> download is still called `OptiMax_Profiler.exe` and the app still says OptiMax inside until a later
-> update. Updates keep working as before, so there is nothing you need to do.
-
-**Want it done for you?** BE4TS also offers [remote PC tuning on Ko-fi](https://ko-fi.com/be4ts).
 
 ---
 
@@ -65,7 +57,7 @@ run-to-run noise. We are not going to call that a boost.
 
 ### A normal-priority "game": 25 → 477 FPS
 
-Kryotune's own stress bench: a frame loop at normal priority against one CPU hog per thread
+OptiMax's own stress bench: a frame loop at normal priority against one CPU hog per thread
 (5800X3D, 16 threads). This is the case throttling exists for, games that don't prioritise
 themselves.
 
@@ -75,7 +67,7 @@ themselves.
 | Hog per core, throttling off | 25 | 108 ms |
 | Hog per core, throttling on | 477 | 2.5 ms |
 
-On an idle PC there is nothing to win back, and Kryotune will tell you so rather than claim a gain.
+On an idle PC there is nothing to win back, and OptiMax will tell you so rather than claim a gain.
 
 **How to test any optimizer:** throw away the first run (warm-up alone was worth +40% average FPS
 in our testing), use the game's built-in benchmark, alternate off/on/off/on, take at least three
@@ -85,12 +77,12 @@ runs per side, and compare 1% lows rather than averages.
 
 ## What it does
 
-- **Simple and Advanced modes.** Kryotune opens in Simple mode: the Dashboard with three main
+- **Simple and Advanced modes.** OptiMax opens in Simple mode: the Dashboard with three main
   toggles, Games and Settings. **Settings > Advanced mode** shows every page and tweak. A tweak that
   is on but hidden in Simple mode is never forgotten: the Dashboard counts it and links to it.
 - **Diagnostics.** Live CPU, GPU, memory, video memory and DPC latency, a stall watchdog, and
-  frame-time capture. When something hitches, Kryotune says what held your machine up, including
-  when the cause was another program or Kryotune itself, and when it cannot help.
+  frame-time capture. When something hitches, OptiMax says what held your machine up, including
+  when the cause was another program or OptiMax itself, and when it cannot help.
 - **System Check.** Compares your graphics and chipset drivers with the latest versions from a
   signed list, and flags drivers with a known problem. It never downloads or installs anything: it
   opens the vendor's page.
@@ -103,13 +95,13 @@ runs per side, and compare 1% lows rather than averages.
   CPU, that program is lowered one step for a minute, then put back.
 - **Tweaks.** GPU MSI mode, the TCP/network latency tweak, MMCSS game profile, Game DVR off, mouse
   1:1, and more. Each one says what it changes.
-- **Every change has an undo.** Kryotune records what you had before it changes something and puts
+- **Every change has an undo.** OptiMax records what you had before it changes something and puts
   that back. **Turn Off All Tweaks** undoes what it applied; **Restore Windows Defaults** goes
   further. Some changes (VBS, MSI mode, interrupt placement, boot timer) need a restart, and the app
   tells you when.
 - **Four skins.** Ember (the default), Classic, Solar Flare and Neon Pulse, each with a light version.
-  [See them](https://kryotune.pages.dev).
-- **Clean uninstall.** The app is listed as OptiMax in **Windows Settings > Apps**, and also has
+  [See them](https://optimax-pro-tuner.pages.dev).
+- **Clean uninstall.** OptiMax is listed in **Windows Settings > Apps**, and also has
   **Settings > Uninstall OptiMax...**. It turns its tweaks off first, removes Start with Windows and
   its Program Files copy, and you choose whether your settings, logs and the program file go too.
 
@@ -118,14 +110,14 @@ runs per side, and compare 1% lows rather than averages.
 1. Download `OptiMax_Profiler.exe` from the
    **[latest release](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest)**.
 2. Run it. It asks for administrator rights itself, because it changes system settings.
-3. Add your game in **Games**, turn on **Core Tweaks**, and play. Kryotune spots the game starting
+3. Add your game in **Games**, turn on **Core Tweaks**, and play. OptiMax spots the game starting
    and applies its settings, then removes them when the game closes.
 
-**Start with Windows** (in Settings) runs Kryotune from a protected copy in
+**Start with Windows** (in Settings) runs OptiMax from a protected copy in
 `C:\Program Files\OptiMax Pro\`, which programs without admin rights cannot change.
 
 **Updates install themselves, and they are signed.** Every update must carry a signature from the
-release key (ECDSA P-256), which is held offline and never on GitHub. An update that is
+OptiMax release key (ECDSA P-256), which is held offline and never on GitHub. An update that is
 unsigned, signed by anyone else, or older than what you run is refused, even if it comes from this
 page.
 
@@ -133,7 +125,7 @@ page.
 
 ## Antivirus and safety
 
-Kryotune changes system settings, asks for administrator rights, and is not code-signed
+OptiMax changes system settings, asks for administrator rights, and is not code-signed
 (Authenticode). Machine-learning scanners sometimes flag that combination, and Windows SmartScreen
 may warn the first time you run a downloaded copy.
 
