@@ -1,7 +1,7 @@
 # OptiMax Pro-Tuner
 
 [![Latest release](https://img.shields.io/github/v/release/BigBE4TS/OptiMax-Pro-Tuner?style=for-the-badge&label=release)](https://github.com/BigBE4TS/OptiMax-Pro-Tuner/releases/latest)
-[![VirusTotal report](https://img.shields.io/badge/VirusTotal-report-blue?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/57d935a5c2e59da5635b8af665fc53fe40795501ae89c7102df8e57b4d098b24)
+[![VirusTotal report](https://img.shields.io/badge/VirusTotal-report-blue?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/gui/file/99b98a1df99734b31dfb5a7ffbf52211eba9b5083b9ed837e60619a2b0341f83)
 [![Microsoft: no detection](https://img.shields.io/badge/Microsoft-no%20detection-brightgreen?style=for-the-badge&logo=windows)](https://www.microsoft.com/en-us/wdsi/submissions)
 [![Website](https://img.shields.io/badge/website-optimax--pro--tuner.pages.dev-7457e0?style=for-the-badge)](https://optimax-pro-tuner.pages.dev)
 
@@ -99,7 +99,7 @@ runs per side, and compare 1% lows rather than averages.
   that back. **Turn Off All Tweaks** undoes what it applied; **Restore Windows Defaults** goes
   further. Some changes (VBS, MSI mode, interrupt placement, boot timer) need a restart, and the app
   tells you when.
-- **Four skins.** Ember (the default), Classic, Solar Flare and Neon Pulse, each with a light version.
+- **Five skins.** Kryo (the default), Ember, Classic, Solar Flare and Neon Pulse, each with a light version.
   [See them](https://optimax-pro-tuner.pages.dev).
 - **Clean uninstall.** OptiMax is listed in **Windows Settings > Apps**, and also has
   **Settings > Uninstall OptiMax...**. It turns its tweaks off first, removes Start with Windows and
@@ -129,13 +129,13 @@ OptiMax changes system settings, asks for administrator rights, and is not code-
 (Authenticode). Machine-learning scanners sometimes flag that combination, and Windows SmartScreen
 may warn the first time you run a downloaded copy.
 
-**v4.9.0 status:**
+**v4.9.1 status:**
 
 From v4.9.0 the app is called Kryotune. It is the same app, and the file keeps its old name.
 
 | Check | Result |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/57d935a5c2e59da5635b8af665fc53fe40795501ae89c7102df8e57b4d098b24) | Checked before release, and cleared by the antivirus vendors |
+| [VirusTotal](https://www.virustotal.com/gui/file/99b98a1df99734b31dfb5a7ffbf52211eba9b5083b9ed837e60619a2b0341f83) | 0 of 70 engines flagged it before release |
 | Microsoft Defender | Not detected (scanned 28 December 2026) |
 
 Earlier versions, including v4.8.0 and v4.6.0, were reviewed by Microsoft's security-intelligence team. For v4.6.0 it
@@ -148,7 +148,7 @@ Get-FileHash .\OptiMax_Profiler.exe -Algorithm SHA256
 ```
 
 It should match the first line of [`OptiMax_Profiler.exe.sha256`](OptiMax_Profiler.exe.sha256). For
-v4.9.0 that is `57d935a5c2e59da5635b8af665fc53fe40795501ae89c7102df8e57b4d098b24`.
+v4.9.1 that is `99b98a1df99734b31dfb5a7ffbf52211eba9b5083b9ed837e60619a2b0341f83`.
 
 ---
 
